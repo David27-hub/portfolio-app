@@ -1,0 +1,108 @@
+/* App.css */
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.soldiers-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* The Circular Card */
+.soldier-card {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #646cff;
+  transition: all 0.4s ease-in-out;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.soldier-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #646cffaa;
+  border-color: #535bf2;
+}
+
+/* Inner content overlay */
+.card-inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  opacity: 0; /* Hidden by default */
+  transition: opacity 0.3s;
+  padding: 10px;
+}
+
+.soldier-card:hover .card-inner {
+  opacity: 1;
+}
+
+/* Image behind the overlay */
+.soldier-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s;
+}
+
+.soldier-card:hover .soldier-img {
+  opacity: 0.3;
+}
+
+.power-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff4757;
+  padding: 4px 8px;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.card-inner h3 {
+  font-size: 1.1rem;
+  margin: 5px 0 0;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.skill-tag {
+  font-size: 0.7rem;
+  background: #646cff;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.location {
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
